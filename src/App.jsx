@@ -77,11 +77,7 @@ const Portfolio = () => {
     reels: [
       { title: "Raw", gradient: "from-red-400 to-orange-400", type: "Before" },
       { title: "Graded", gradient: "from-cyan-300 to-pink-300", type: "After",video: neveenkuchian },
-      {
-        title: "Final Cut",
-        gradient: "from-purple-400 to-indigo-600",
-        type: "Final",
-      },
+      
     ],
     podcasts: [
       { title: "Tech Talk", gradient: "from-yellow-300 to-red-400",video:ventshows, },
@@ -388,77 +384,76 @@ const softwareIcons = [
 
         {/* Retention Reels */}
         <div className="mb-16">
-          <h3 className="text-3xl font-semibold mb-4 text-cyan-400">
-            Retention Reels
-          </h3>
-          <p className="text-center text-gray-400 mb-8">
-            Expert in editing retention-driven reels, shorts, and videos
-            designed to captivate and engage audiences.
-          </p>
+  <h3 className="text-3xl font-semibold mb-4 text-cyan-400">
+    Retention Reels
+  </h3>
+  <p className="text-center text-gray-400 mb-8">
+    Expert in editing retention-driven reels, shorts, and videos
+    designed to captivate and engage audiences.
+  </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {portfolioItems.reels.map((item, index) => (
-              <div
-                key={index}
-                className="group relative aspect-video bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300"
-              >
-
-               <video
-  src={item.video} // your video file
-  className="w-full h-full object-contain max-h-96 rounded-lg bg-black"
-  autoPlay
-  muted
-  loop
-  playsInline
-/>
-                <div
-                  className={`w-full h-full bg-gradient-to-br ${item.gradient} flex items-center justify-center text-2xl font-bold text-white`}
-                >
-                  {item.title}
-                </div>
-                <div className="absolute inset-0 bg-gradient-to-br from-red-400/90 to-cyan-400/90 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
-                  <div className="text-center">
-                    <Play className="w-19 h-19 mx-auto mb-2" />
-                    <span className="text-lg font-semibold">View Project</span>
-                  </div>
-                </div>
-              </div>
-            ))}
+  <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-8">
+    {portfolioItems.reels.map((item, index) => (
+      <div
+        key={index}
+        className="group relative w-full max-w-5xl mx-auto aspect-video bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300"
+      >
+        <video
+          src={item.video} // your video file
+          className="w-full h-full object-contain rounded-lg bg-black"
+          autoPlay
+          muted
+          loop
+          playsInline
+        />
+        <div
+          className={`w-full h-full bg-gradient-to-br ${item.gradient} flex items-center justify-center text-2xl font-bold text-white`}
+        >
+          {item.title}
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-br from-red-400/90 to-cyan-400/90 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center">
+          <div className="text-center">
+            <Play className="w-20 h-20 mx-auto mb-2" />
+            <span className="text-lg font-semibold">View Project</span>
           </div>
         </div>
-
-        {/* YouTube Podcast */}
-        <div className="mb-16">
-          <h3 className="text-3xl font-semibold mb-8 text-cyan-400">
-            YouTube Podcast
-          </h3>
-
-       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-  {portfolioItems.podcasts.map((item, index) => (
-    <div
-      key={index}
-      className="group relative max-w-3xl mx-auto aspect-video bg-gray-900 rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300"
-    >
-      <video
-        src={item.video} // Replace with your imported video file path
-        className="w-full h-full object-contain max-h-96 rounded-lg bg-black"
-        autoPlay
-        muted
-        loop
-      />
-
-      {/* Overlay on hover */}
-      <div className="absolute inset-0 bg-gradient-to-br from-red-400/90 to-cyan-400/90 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center rounded-lg">
-        <div className="text-center">
-          <Play className="w-12 h-12 mx-auto mb-1" />
-          <span className="text-base font-semibold">View Project</span>
-        </div>
       </div>
-    </div>
-  ))}
+    ))}
+  </div>
 </div>
 
+
+        {/* YouTube Podcast */}
+     <div className="mb-16">
+  <h3 className="text-3xl font-semibold mb-8 text-cyan-400">
+    YouTube Podcast
+  </h3>
+
+  <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-8">
+    {portfolioItems.podcasts.map((item, index) => (
+      <div
+        key={index}
+        className="group relative w-full max-w-5xl mx-auto aspect-video bg-gray-900 rounded-2xl overflow-hidden hover:scale-105 transition-all duration-300"
+      >
+        <video
+          src={item.video} // Replace with your imported video file path
+          className="w-full h-full object-contain rounded-lg bg-black"
+          autoPlay
+          muted
+          loop
+        />
+
+        {/* Overlay on hover */}
+        <div className="absolute inset-0 bg-gradient-to-br from-red-400/90 to-cyan-400/90 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center rounded-lg">
+          <div className="text-center">
+            <Play className="w-16 h-16 mx-auto mb-2" />
+            <span className="text-lg font-semibold">View Project</span>
+          </div>
         </div>
+      </div>
+    ))}
+  </div>
+</div>
 
         {/* Thumbnails and Banners */}
       <div>
