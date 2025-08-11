@@ -21,11 +21,7 @@ import premiere from "./assets/PremierePro.png"
 import aftereffects from "./assets/aftereffects-logo.png"
 import photoshop from "./assets/photoshop-logo.png"
 import insta from "./assets/Instagram_icon.png.webp"
-import rentsun from "./assets/retunsun.mp4"
-import ventshows from "./assets/ventshows.mp4"
-import sentcode from "./assets/sentcode.mp4"
-import indian from "./assets/indian.mp4"
-import neveenkuchian from "./assets/neveenkuchian.mp4"
+
 import btree from "./assets/btree.jpeg"
 import slik from "./assets/slik.jpeg"
 import Linked from "./assets/linkedin.png";
@@ -77,13 +73,13 @@ const Portfolio = () => {
   const portfolioItems = {
     reels: [
       // { title: "Raw", gradient: "from-red-400 to-orange-400", type: "Before" },
-      { title: "Graded", gradient: "from-cyan-300 to-pink-300 ", type: "After",video: neveenkuchian },
+      { title: "Graded", gradient: "from-cyan-300 to-pink-300 ", type: "After",video: "vido/videos/neveenkuchian (1).mp4" },
     ],
     podcasts: [
-      { title: "Tech Talk", gradient: "from-yellow-300 to-red-400",video:ventshows, },
-      { title: "Business Insights", gradient: "from-blue-400 to-blue-600",video:sentcode },
-      { title: "Creative Process", gradient: "from-pink-400 to-red-500",video:indian},
-      { title: "Industry Trends", gradient: "from-blue-300 to-blue-800",video: rentsun, },
+      { title: "Tech Talk", gradient: "from-yellow-300 to-red-400",video:"/vido/videos/ventshows.mp4", },
+      { title: "Business Insights", gradient: "from-blue-400 to-blue-600",video:"/vido/videos/sentcode.mp4" },
+      { title: "Creative Process", gradient: "from-pink-400 to-red-500",video:"/vido/videos/indian.mp4"},
+      { title: "Industry Trends", gradient: "from-blue-300 to-blue-800",video: "/vido/videos/You’re not in love, you’re in limerence.It feels like love, but it’s actually your brain clingin (1).mp4", },
     ],
     thumbnails: [
       {  gradient: "bg-black ",icon: btree },
@@ -153,7 +149,7 @@ const Portfolio = () => {
                 {[
                   "About Me",
                   "Skills",
-                  "What I Offer",
+                  
                   "Portfolio",
                   "Contact me",
                 ].map((item, index) => {
@@ -182,7 +178,7 @@ const Portfolio = () => {
       href="/VenkatRESUME.pdf"
       target="_blank"
       rel="noopener noreferrer"
-      className="px-3 py-2 text-lg font-semibold text-gray-300 hover:text-red-400 transition-all duration-300"
+      className="px-3 py-2 text-lg font text-gray-300 hover:text-red-400 transition-all duration-300"
       style={{ textDecoration: "none" }}
     >
       Resume
@@ -207,13 +203,13 @@ const Portfolio = () => {
               {[
                 "About Me",
                 "Skills",
-                "What Skills Offer",
+                
                 "Portfolio",
                 "Contact me",
               ].map((item, index) => {
                 const sectionId = [
                   "about",
-                  "skills",
+                 
                   "services",
                   "portfolio",
                   "contact",
@@ -233,7 +229,7 @@ const Portfolio = () => {
       href="/VenkatRESUME.pdf"
       target="_blank"
       rel="noopener noreferrer"
-      className="px-3 py-2 text-lg font-semibold text-gray-300 hover:text-red-400 transition-all duration-300"
+      className="px-3 py-2 text-lg font text-gray-300 hover:text-red-400 transition-all duration-300"
       style={{ textDecoration: "none" }}
     >
       Resume
