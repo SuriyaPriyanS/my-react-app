@@ -73,7 +73,7 @@ const Portfolio = () => {
   const portfolioItems = {
     reels: [
       // { title: "Raw", gradient: "from-red-400 to-orange-400", type: "Before" },
-      // { title: "Graded", gradient: "from-cyan-300 to-pink-300 ", type: "After",video: "vido/videos/neveenkuchian (1).mp4" },
+       { title: "Graded", gradient: "from-cyan-300 to-pink-300 ", type: "After",video: "vido/videos/neveenkuchian (1) (1).mp4" },
     ],
     podcasts: [
       { title: "Tech Talk", gradient: "from-yellow-300 to-red-400",video:"/vido/videos/ventshows.mp4", },
